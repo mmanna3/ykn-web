@@ -306,8 +306,9 @@ section { scroll-margin-top: 80px; }
 
 /* ---------- about ---------- */
 .about { padding: var(--gap-section) var(--pad); max-width: 1440px; margin: 0 auto; }
-.people { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(28px, 4vw, 56px); }
-@media (max-width: 900px) { .people { grid-template-columns: 1fr; max-width: 520px; } }
+.people { display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(28px, 3.5vw, 48px); }
+@media (max-width: 1100px) { .people { grid-template-columns: repeat(2, 1fr); max-width: 760px; } }
+@media (max-width: 560px) { .people { grid-template-columns: 1fr; max-width: 520px; } }
 .person h3 { font-size: 40px; letter-spacing: -.04em; margin: 28px 0 4px; }
 .person__role { font: 600 13.5px var(--mono); color: var(--muted); margin: 0 0 16px; }
 .person p:last-child { margin: 0; color: var(--ink-2); }
@@ -316,10 +317,12 @@ section { scroll-margin-top: 80px; }
   display: grid; place-items: center; border: 2px solid var(--ink);
   transition: border-radius .8s var(--ease), transform .6s var(--ease);
 }
-.avatar span { font-weight: 800; font-size: clamp(110px, 12vw, 170px); letter-spacing: -.06em; line-height: 1; }
+.avatar span { font-weight: 800; font-size: clamp(100px, 9vw, 150px); letter-spacing: -.06em; line-height: 1; }
 .avatar__deco { position: absolute; right: 10%; top: 8%; font: 700 28px var(--mono); font-style: normal; background: var(--paper); border: 2px solid var(--ink); border-radius: 14px; padding: 4px 10px; transform: rotate(8deg); }
 .avatar--m { background: var(--lime); }
 .avatar--c { background: var(--ink); color: var(--lime); border-radius: 55% 45% 40% 60% / 45% 55% 45% 55%; }
+.avatar--g { background: #fff; color: var(--ink); border-radius: 45% 55% 60% 40% / 55% 40% 60% 45%; box-shadow: 8px 8px 0 var(--lime); }
+.avatar--g .avatar__deco { background: var(--lime); }
 .avatar--you { background: transparent; border-style: dashed; color: var(--muted); }
 .person:hover .avatar { border-radius: 50%; transform: rotate(-4deg); }
 .person--you .avatar span { font-size: clamp(90px, 10vw, 140px); }
