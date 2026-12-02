@@ -116,7 +116,7 @@ a { color: inherit; }
 @keyframes pulse { 50% { box-shadow: 0 0 0 9px color-mix(in srgb, var(--lime) 0%, transparent); } }
 .hero__title {
   margin: 0; font-weight: 800; letter-spacing: -.05em; line-height: .9;
-  font-size: clamp(56px, 12.5vw, 196px);
+  font-size: clamp(40px, 12.5vw, 196px);
 }
 .hero__title > span { display: block; }
 .hero__line2 { padding-left: clamp(0px, 9vw, 160px); }
